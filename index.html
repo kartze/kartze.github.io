@@ -173,47 +173,6 @@
     });
   </script>
 
-  <!-- Fade in/out sidebar on scroll -->
-  <script>
-    var prev = 0;
-    var $window = $(window);
-    var nav = $('.fixed-area');
-    var footer = $('.fixed-footer');
-
-    $window.on('scroll', function() {
-      var scrollTop = $window.scrollTop();
-      nav.toggleClass('hidden', scrollTop > prev);
-      footer.toggleClass('hidden', scrollTop > prev);
-      prev = scrollTop;
-    });
-  </script>
-
-  <!-- Fade in #fixed-area on mouseover -->
-  <script>
-    $(".fixed-area").on('mouseover', function() {
-      $(".fixed-area").removeClass('hidden');
-    });
-  </script>
-
-  <!-- Fade in #fixed-footer on mouseover -->
-  <script>
-    $(".fixed-footer").on('mouseover', function() {
-      $(".fixed-footer").removeClass('hidden');
-    });
-  </script>
-
-  <!-- Global Site Tag (gtag.js) - Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=GA_TRACKING_ID"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-
-    function gtag() {
-      dataLayer.push(arguments);
-    }
-    gtag('js', new Date());
-
-    gtag('config', 'UA-128289249-1');
-  </script>
 </body>
 
 </html>
